@@ -1,0 +1,11 @@
+--- EVENT REPORT ---
+Technical: 1 events
+Cultural: 2 events
+Sports: 1 events
+Other: 0 events
+sports | Active: 1 | Places left: 99
+Singing | Active: 1 | Places left: 49
+hackthon | Active: 0 | Places left: 100
+dance | Active: 0 | Places left: 100
+Distinct Participating Departments: 1 -> [ECE]
+Cancelled Registrations: 0

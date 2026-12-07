@@ -1,0 +1,6 @@
+1|Sunitha|CSE
+2|deepu|ece
+3|srikar|cse
+4|sreeman|EEE
+5|sunitha|CSE
+6|chandana|CSE

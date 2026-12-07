@@ -1,0 +1,6 @@
+1|sports|2026-11-21|Sports|100
+2|Singing|2026-11-26|Cultural|50
+3|hackthon|2026-11-26|Technical|100
+4|dance|2026-11-26|Cultural|100
+5|cultural|2026-12-12|Cultural|20
+6|cricket|2026-12-12|Sports|100
